@@ -3,6 +3,35 @@
 // Write or change posts in your notes folder instead.
 
 posts.push({
+  id: "growing-up",
+  date: "2026-12-12",
+  title: "Growing Up",
+  tags: [],
+  html: `
+<img class="post-photo" src="photos/PLVD7264.jpg" alt="">
+<p>I'm working to understand what it means to be an adult. This past week I learned that I don't want to stop having fun as an adult. Some recent scenarios helped me figure it out. The first was the Thanksgiving celebration we had last week. A Fulbright researcher hosted the ETAs and other Fulbright researchers for a dinner together. This inherently created a split between ETAs and researchers, so my friends and I had a pep talk and decided we would make friends and socialize so it wouldn't be awkward. We also agreed to be mature and professional when meeting new people.</p>
+<p>I think anyone except us could have guessed we would not stick to that agreement. The researchers turned out to be pretty dull and had no sense of humor. So we got bored and made our own jokes and I had real laughs that the others weren't offering. At one point, we were asked "how old are you guys, btw." Which brought up the fact that we were older than both of them...</p>
+<p>I think some people would take this as a "look in the mirror" moment and do some soul-searching, but I don't feel the need. I'm not missing something here. I could act an adult and be proper and put on the same face that everyone else does. And I would find it unbelievably boring. Instead, I'm making a joke that they are not in on. Maybe if they grew up and matured a bit, they'd understand the joke and have a little more fun in their lives. I guess this is why some people turn older and grayer than others. You keep the face on for long enough and get stuck in it.</p>
+<img class="post-photo" src="photos/PLVD7392.jpg" alt="Rooftop Bar in the business district.">
+<p class="post-photo-caption">Rooftop Bar in the business district.</p>
+<p>I like Jakarta. The only way I can think to describe it is like an Asian Gotham city. There is so much scale here, and you see all of it. I was stuck in a tiny corner and I saw more people than I've seen in the last three months. I get the sense that everything happens here. Good things, bad things, and everything in between and you'll only see a tiny percentage of it. It all feels very real.</p>
+<img class="post-photo" src="photos/PLVD7285.jpg" alt="Istiqlal Mosque in Jakarta">
+<p class="post-photo-caption">Istiqlal Mosque in Jakarta</p>
+<img class="post-photo" src="photos/PLVD7347.jpg" alt="The cathedral across the street from the Jakarta Mosque.">
+<p class="post-photo-caption">The cathedral across the street from the Jakarta Mosque.</p>
+<p>I'm starting to realize my love for holy places. In the US and Europe, I knew I had a love for churches because they were available. Being here now, I see that what I love is the feeling of a place of worship. Visiting mosques and Confucian temples, I feel the same way I felt in cathedrals in Europe. They are one of the only places I feel rested and at peace. I think a lot of that has to do with the sense of scale and quiet, but the purpose is important too. I felt particularly at peace in the Rothko chapel in Houston, which was tiny.</p>
+<hr>
+<p>I'm trying to start meditating. For me, the most interesting part is learning about different ways to view thoughts.</p>
+<p>I keep coming back to the idea that your thoughts are not the same as your conscience. I grew up realizing the delineation between my body and my brain. I'm still one "self," but the body and mind are two separate entities that work together. What I'm struggling to understand now is the further delineation between thoughts and consciousness. I read about the idea that your thoughts are not really you. And distancing yourself from your thoughts as an observer is a way to sort of "tap in" to that greater consciousness. At least that's my understanding of it so far. I think it's helpful because it lets me slow down from my racing thoughts. I like to imagine myself sitting on a couch and watching tv, and the images on the tv are my fleeting thoughts. Or I'm at a metro station, and the trains racing by are thoughts. But I don't have to get on any of them, I can simply let them go by.</p>
+<p>So far it's not working. My mom says I have a "busy brain." I think this will take time.</p>
+<hr>
+<img class="post-photo" src="photos/DP2M0577.jpg" alt="Clouds over Mount Muria.">
+<p class="post-photo-caption">Clouds over Mount Muria.</p>
+<p>I saw the sky today. I looked out my window and saw the corner of the mountain for the first time since I got here. Hopped on my bike and rode to a field to see it properly. I could see almost the whole mountain. I don't think I ever realized how close it was to town. I also saw some of the most incredible clouds I've seen yet, wispy cirrus and a giant storm cloud growing into an anvil. I laid down in the sun and watched the clouds for a while. I haven't felt that in a while.</p>
+`
+});
+
+posts.push({
   id: "joy-and-snow",
   date: "2026-11-25",
   title: "Joy and Snow",
